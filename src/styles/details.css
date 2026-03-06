@@ -1,0 +1,18 @@
+.detail{
+  max-width:800px;
+  margin:auto;
+  background:white;
+  padding:35px;
+  border-radius:12px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.1);
+}
+
+.detail h1{
+  margin-bottom:20px;
+  color:#0f172a;
+}
+
+.detail p{
+  line-height:1.8;
+  color:#444;
+}

@@ -1,0 +1,35 @@
+.nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:15px 50px;
+  background:#0f172a;
+  color:white;
+}
+
+.nav-links a{
+  margin-left:25px;
+  text-decoration:none;
+  color:white;
+  font-weight:500;
+  position:relative;
+}
+
+.nav-links a::after{
+  content:'';
+  position:absolute;
+  width:0%;
+  height:2px;
+  background:#38bdf8;
+  left:0;
+  bottom:-3px;
+  transition:0.3s;
+}
+
+.nav-links a:hover::after{
+  width:100%;
+}
+
+.nav-links a:hover{
+  color:#38bdf8;
+}
